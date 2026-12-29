@@ -1,9 +1,11 @@
 class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
-        x=len(nums)
-        if  x==len(set(nums)):
-            return False
-        else:
-            return True
-
+    def containsDuplicate(self, nums: list[int]) -> bool:
+        num=sorted(nums)
+        for i in range(len(num)-1):
+            if num[i]==num[i+1]:
+                return True
+            else:
+                i+=1
+        return False
+            
         
